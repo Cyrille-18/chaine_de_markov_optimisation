@@ -38,8 +38,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--epsilon",
         type=float,
-        default=0.1,
-        help="paramètre de la cible mu_hat(eps)",
+        default=0.25,
+        help="paramètre de la cible mu_hat(eps) (défaut : 0.25)",
     )
     return parser.parse_args()
 
