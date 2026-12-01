@@ -37,19 +37,20 @@ python main.py
 ```
 
 Par défaut, le programme utilise les données `data/data_small_roads.mat` et
-`ε = 0.1`. Il résout le problème, affiche les erreurs de vérification de `Ĝ`
+`ε = 0.25`. Il résout le problème, affiche les erreurs de vérification de `Ĝ`
 et les transitions les plus modifiées, puis calcule les résultats pour
 `ε ∈ {0.05, 0.1, 0.25, 0.5, 0.75}` afin de tracer la sensibilité.
 
 Pour choisir une autre valeur de `ε` ou un autre fichier de données :
 
 ```powershell
-python main.py --epsilon 0.25
-python main.py --data chemin\vers\reseau.mat --epsilon 0.25
+python main.py --epsilon 0.1
+python main.py --data chemin\vers\reseau.mat --epsilon 0.5
 ```
 
 `ε` doit être compris entre 0 et 1. La valeur fournie à `--epsilon` détermine
-la solution principale; la série de valeurs de sensibilité reste fixe.
+la solution principale; sans option `--epsilon`, la valeur `0.25` est utilisée.
+La série de valeurs de sensibilité reste fixe.
 
 ## Vérifications et graphiques
 
